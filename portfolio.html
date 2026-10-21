@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ogonna Eli | Portfolio</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  </head>
+    <!--- Navigation Bar --->
+<body>
+  <nav>
+    <div class="navbar" id="mynavbar">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT ME</a>
+      <a href="resume.html">RESUME</a>
+      <a href="portfolio.html" class="active">PORTFOLIO</a>
+      <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </nav>
+  <!--- Section 1: Title --->
+  <div class="about_me_title">
+    <div class="about_me_text">
+      <h1>PORTFOLIO</h1>
+    </div>
+  </div>
+<!-- Portfolio Gallery Grid -->
+<div style="background-color: var(--alternative)">
+  <div style="max-width: 1800px; margin: 0 auto !important; float: none !important;">
+  <!--- Section 2a: GIS Portfolio control buttons --->
+  <div class="portfolio_cont">
+  <div id="myBtnContainer">
+    <button class="portbtn portactive" onclick="filterSelection('all')"> Show all</button>
+    <button class="portbtn" onclick="filterSelection('GIS')"> GIS</button>
+    <button class="portbtn" onclick="filterSelection('remotesensing')"> Remote Sensing</button>
+    <button class="portbtn" onclick="filterSelection('webmaps')"> Web Mapping</button>
+      </div>
+<div class="portrow">
+  <div class="portcolumn GIS">
+    <div class="portcontent">
+      <a href="https://github.com/ogoeli/GSP535/blob/main/WEEK9/VsCode/midterm.py" target="" class="port_txt">
+        <img src="images/ProjectArcpyMidterm.png" alt="GIS Automation Project" style="width:100%">
+        <h3 style="font-family: 'Montserrat', sans-serif;">GIS Automation Project</h3>
+        <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+  <div class="portcolumn GIS remotesensing">
+    <div class="portcontent">
+      <a href="https://github.com/ogoeli/NIKA_CODE/blob/main/Assignment_3.ipynb" target="" class="port_txt">
+        <img src="images/ProjectNikaLandClassifier.png" alt="Land Use Classification (2025)" style="width:100%">
+        <h3 style="font-family: 'Montserrat', sans-serif;">Land Use Classification (2025)</h3>
+        <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+  <div class="portcolumn remotesensing">
+    <div class="portcontent">
+      <a href="https://github.com/ogoeli/SICB2025_CV/blob/main/deepLearningNotebooks/1_training/SICB_CNN_transferLearning.ipynb" target="" class="port_txt">
+        <img src="images/ProjectTreeHealthClassifier.png" alt="Tree Health Classifier Project" style="width:100%">
+        <h3 style="font-family: 'Montserrat', sans-serif;">Tree Health Classifier Project</h3>
+        <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+  <div class="portcolumn GIS remotesensing">
+    <div class="portcontent">
+      <a href="https://thrivingearthexchange.org/project/boynton-beach-fl-2/" target="" class="port_txt">
+      <img src="images/ProjectTEXPoster.png" alt="Urban Heat Vulnerability Mapping: Preliminary Analysis" style="width:100%">
+      <h3 style="font-family: 'Montserrat', sans-serif;">Urban Heat Vulnerability Mapping: Preliminary Analysis</h3>
+      <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+  <div class="portcolumn webmaps">
+    <div class="portcontent">
+      <a href="https://www.arcgis.com/apps/dashboards/a62f391fde2e4a668aa8b6b32a5a5bd0#" target="" class="port_txt">
+      <img src="images/WalmartDashboard.png" alt="Visualizing Walmart Store Density Across U.S. States" style="width:100%">
+      <h3 style="font-family: 'Montserrat', sans-serif;">Visualizing Walmart Store Density Across U.S. States</h3>
+      <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+  <div class="portcolumn webmaps">
+    <div class="portcontent">
+      <a href="https://www.arcgis.com/apps/dashboards/7551f70e7a3a42639581385f343405aa#" target="" class="port_txt">
+      <img src="images/FreightFlowDashboard.png" alt="Freight flows" style="width:100%">
+      <h3 style="font-family: 'Montserrat', sans-serif;">Freight Flow Dashboard</h3>
+      <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+  <div class="portcolumn GIS">
+    <div class="portcontent">
+      <a href="projects/documents/Store Layout.pdf" target="" class="port_txt">
+      <img src="images/StoreDensityPicture.png" alt="Car" style="width:100%">
+      <h3 style="font-family: 'Montserrat', sans-serif;">Walmart Store per 100,000 People (1962-2006)</h3>
+      <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+  <div class="portcolumn GIS">
+    <div class="portcontent">
+      <a href="projects/documents/County Layout.pdf" target="" class="port_txt">
+      <img src="images/CountyIncomePicture.png" alt="Car" style="width:100%">
+      <h3 style="font-family: 'Montserrat', sans-serif;">County Income Analysis</h3>
+      <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+  <div class="portcolumn GIS">
+    <div class="portcontent">
+      <a href="projects/documents/Hazards Layout_3.pdf" target="" class="port_txt">
+      <img src="images/HazradLayoutPicture.png" alt="Car" style="width:100%">
+      <h3 style="font-family: 'Montserrat', sans-serif;">Pacific Ocean Volcanic Hazards</h3>
+      <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+  <div class="portcolumn remotesensing">
+    <div class="portcontent">
+      <a href="https://code.earthengine.google.com/145f4d0fd171a94aa3d403b3656495ca" target="" class="port_txt">
+      <img src="images/LULC_GEE_Project.png" alt="Car" style="width:100%">
+      <h3 style="font-family: 'Montserrat', sans-serif;">Land Use Analysis with Google Earth Engine Javascript API</h3>
+      <h4>Image Credit: Ogonna Eli</h4>
+      </a>
+    </div>
+  </div>
+ </div>
+<!-- END GRID -->
+</div>
+</div>
+</div>
+  <!--- Section 3: Contact Information --->
+  <div class="about_me_interests_cont_pg2">
+    <div class="about_me_interests_pg2">
+      <br>
+      <h2 style="font-family: 'Montserrat', sans-serif;">Contact</h2>
+      <br>
+      <p>Please feel free to contact me through my LinkedIn Account below.</p>
+      <br>
+    </div>
+  </div>
+  <!--- Footer --->
+  <div class="top_footer">
+    <p style="font-size: 24px; font-family: 'Montserrat', sans-serif;">Contact Me</p>
+    <a href="https://www.linkedin.com/in/ogonna-eli-219061157/"><i class="fa fa-linkedin"></i></a>
+    <a href="https://github.com/ogoeli"><i class="fa fa-github"></i></a>
+  </div>
+  <div class="bottom_footer">
+    <p><small>&copy; Copyright 2026, Caroline Williams</small></p>
+  </div>
+  <script src="scripts/filter.js"></script>
+  <script src="scripts/icon.js"></script>
+  </body>
+</html>
